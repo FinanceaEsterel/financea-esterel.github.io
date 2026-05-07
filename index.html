@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>FINANCEA ESTÉREL | Expert-Comptable PME — Var & Côte d'Azur</title>
+<meta name="description" content="Cabinet d'expertise-comptable à Fréjus. FINANCEA ESTÉREL accompagne les TPE et PME du Var et des Alpes-Maritimes en comptabilité, fiscalité et paie. Premier RDV offert." />
+<meta name="keywords" content="expert-comptable Fréjus, expert-comptable Var, cabinet comptable PME, comptabilité Saint-Raphaël, expertise comptable Cannes, fiscalité entreprise Côte d'Azur" />
+<link rel="canonical" href="https://financea-esterel.github.io" />
+<meta property="og:title" content="FINANCEA ESTÉREL | Expert-Comptable PME" />
+<meta property="og:description" content="Cabinet d'expertise-comptable pour TPE et PME sur la Côte d'Azur. Premier rendez-vous offert." />
+<meta property="og:url" content="https://financea-esterel.github.io" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="robots" content="index, follow" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          navy: '#0D1E3C',
+          'navy-deep': '#0A1628',
+          gold: '#C9A84C',
+          'gold-soft': '#E0C480',
+          cream: '#F8F4EE',
+          muted: '#6B7A8D',
+          success: '#2E7D5E',
+        },
+        fontFamily: {
+          display: ['"Playfair Display"', 'serif'],
+          sans: ['"DM Sans"', 'system-ui', 'sans-serif'],
+        },
+        boxShadow: {
+          'soft': '0 10px 40px -12px rgba(13,30,60,0.15)',
+          'gold': '0 10px 30px -10px rgba(201,168,76,0.45)',
+        }
+      }
+    }
+  }
+</script>
+
+<style>
+  :root{
+    --color-navy:#0D1E3C;
+    --color-gold:#C9A84C;
+    --color-cream:#F8F4EE;
+  }
+  html{scroll-behavior:smooth}
+  body{font-family:'DM Sans',system-ui,sans-serif;color:#0D1E3C;background:#fff;-webkit-font-smoothing:antialiased}
+  .font-display{font-family:'Playfair Display',serif}
+  .label-tracked{letter-spacing:.22em;text-transform:uppercase;font-size:12px;font-weight:500}
+  .gold-rule{height:1px;width:64px;background:linear-gradient(90deg,transparent,#C9A84C,transparent)}
+  .geo-bg{
+    background-image:
+      linear-gradient(135deg, rgba(201,168,76,.06) 1px, transparent 1px),
+      linear-gradient(45deg, rgba(255,255,255,.03) 1px, transparent 1px);
+    background-size: 32px 32px, 32px 32px;
+  }
+  .dot-grid{
+    background-image: radial-gradient(rgba(201,168,76,.18) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease, transform .9s ease}
+  .reveal.in{opacity:1;transform:none}
+  .btn-gold{position:relative;overflow:hidden;background:#C9A84C;color:#0D1E3C;font-weight:600;transition:transform .25s ease, box-shadow .25s ease}
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 34px -12px rgba(201,168,76,.55)}
+  .btn-gold::after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;background:linear-gradient(120deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:left .8s ease}
+  .btn-gold:hover::after{left:140%}
+  .btn-outline{border:1px solid rgba(255,255,255,.6);color:#fff;transition:all .25s ease}
+  .btn-outline:hover{background:#fff;color:#0D1E3C}
+  .card-hover{transition:transform .35s ease, box-shadow .35s ease}
+  .card-hover:hover{transform:translateY(-6px);box-shadow:0 24px 50px -20px rgba(13,30,60,.25)}
+  .quote-mark{font-family:'Playfair Display',serif;font-size:80px;line-height:.8;color:#C9A84C}
+  details[open] .faq-icon{transform:rotate(45deg)}
+  .faq-icon{transition:transform .3s ease}
+  details summary::-webkit-details-marker{display:none}
+  .pill{display:inline-block;padding:.45rem 1rem;border:1px solid rgba(13,30,60,.15);border-radius:9999px;background:#fff;color:#0D1E3C;font-size:.85rem;margin:.25rem;transition:all .2s ease}
+  .pill:hover{background:#0D1E3C;color:#fff;border-color:#0D1E3C}
+  .input{width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);color:#fff;padding:.85rem 1rem;border-radius:.5rem;font-size:.95rem;transition:all .2s ease}
+  .input::placeholder{color:rgba(255,255,255,.45)}
+  .input:focus{outline:none;border-color:#C9A84C;background:rgba(255,255,255,.12);box-shadow:0 0 0 3px rgba(201,168,76,.18)}
+  select.input option{color:#0D1E3C}
+  .nav-link{position:relative;color:#0D1E3C;font-weight:500;font-size:.95rem}
+  .nav-link::after{content:"";position:absolute;left:0;bottom:-6px;width:100%;height:2px;background:#C9A84C;transform:scaleX(0);transform-origin:right;transition:transform .35s ease}
+  .nav-link:hover::after{transform:scaleX(1);transform-origin:left}
+  .hero-img{filter:brightness(.45) saturate(1.05)}
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+  .floaty{animation:floaty 6s ease-in-out infinite}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"AccountingService",
+  "name":"FINANCEA ESTÉREL",
+  "description":"Cabinet d'expertise-comptable pour PME et TPE dans le Var et les Alpes-Maritimes",
+  "url":"https://financea-esterel.github.io",
+  "telephone":"+33400000000",
+  "address":{"@type":"PostalAddress","addressLocality":"Fréjus","addressRegion":"Var","postalCode":"83600","addressCountry":"FR"},
+  "areaServed":["Fréjus","Saint-Raphaël","Cannes","Nice","Toulon","Var","Alpes-Maritimes"],
+  "priceRange":"€€",
+  "openingHours":"Mo-Fr 09:00-18:00"
+}
+</script>
+</head>
+<body class="bg-white text-navy">
+
+<!-- NAV -->
+<header id="top" class="fixed top-0 inset-x-0 z-50 bg-white/85 backdrop-blur border-b border-black/5">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
+    <a href="#top" class="flex items-baseline gap-2">
+      <span class="font-display font-bold text-2xl text-navy">FINANCEA</span>
+      <span class="label-tracked text-gold">Estérel</span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-10">
+      <a href="#services" class="nav-link">Nos services</a>
+      <a href="#pourquoi-nous" class="nav-link">Pourquoi nous</a>
+      <a href="#tarifs" class="nav-link">Tarifs</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <a href="#contact" class="hidden lg:inline-flex btn-gold rounded-full px-6 py-3 text-sm">Demander un devis gratuit</a>
+    <button id="menuBtn" aria-label="Menu" class="lg:hidden text-navy">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+  <div id="mobileMenu" class="hidden lg:hidden border-t border-black/5 bg-white">
+    <div class="px-6 py-4 flex flex-col gap-4">
+      <a href="#services" class="nav-link">Nos services</a>
+      <a href="#pourquoi-nous" class="nav-link">Pourquoi nous</a>
+      <a href="#tarifs" class="nav-link">Tarifs</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <a href="#contact" class="btn-gold rounded-full px-6 py-3 text-sm text-center">Demander un devis gratuit</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="relative min-h-screen flex items-center bg-navy text-white overflow-hidden pt-28 pb-20">
+  <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1920&q=80" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover hero-img"/>
+  <div class="absolute inset-0 bg-gradient-to-br from-navy/95 via-navy/85 to-navy/95"></div>
+  <div class="absolute inset-0 geo-bg opacity-50"></div>
+  <div class="absolute -right-20 top-32 w-[420px] h-[420px] rounded-full bg-gold/10 blur-3xl floaty"></div>
+
+  <div class="relative max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-12 gap-10 items-center">
+    <div class="lg:col-span-8 reveal">
+      <div class="flex items-center gap-3 mb-6">
+        <span class="gold-rule"></span>
+        <span class="label-tracked text-gold">Cabinet d'expertise-comptable · Côte d'Azur</span>
+      </div>
+      <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-7xl leading-[1.05] text-white">
+        L'expertise-comptable<br/>qui accompagne <em class="text-gold not-italic">vos ambitions</em><br/>sur la Côte d'Azur
+      </h1>
+      <p class="mt-8 text-lg lg:text-xl text-cream/80 max-w-2xl leading-relaxed">
+        FINANCEA ESTÉREL accompagne les TPE et PME du Var et des Alpes-Maritimes dans leur comptabilité, fiscalité et gestion. <span class="text-white">Simple, réactif, local.</span>
+      </p>
+      <div class="mt-10 flex flex-wrap gap-4">
+        <a href="#contact" class="btn-gold rounded-full px-8 py-4 text-base">Demander un devis gratuit →</a>
+        <a href="#services" class="btn-outline rounded-full px-8 py-4 text-base font-medium">Découvrir nos services</a>
+      </div>
+      <div class="mt-12 grid sm:grid-cols-3 gap-6 max-w-2xl">
+        <div class="flex items-center gap-3"><span class="text-gold text-xl">✓</span><span class="text-sm text-cream/85">Expert-comptable inscrit à l'Ordre</span></div>
+        <div class="flex items-center gap-3"><span class="text-gold text-xl">✓</span><span class="text-sm text-cream/85">Réponse sous 24h</span></div>
+        <div class="flex items-center gap-3"><span class="text-gold text-xl">✓</span><span class="text-sm text-cream/85">Premier rendez-vous offert</span></div>
+      </div>
+    </div>
+    <div class="hidden lg:block lg:col-span-4 reveal">
+      <div class="relative">
+        <div class="absolute inset-0 bg-gold/20 rounded-3xl blur-2xl"></div>
+        <div class="relative rounded-3xl overflow-hidden border border-white/10 shadow-2xl">
+          <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=900&q=80" alt="Estérel coastline" loading="lazy" class="w-full h-[520px] object-cover"/>
+          <div class="absolute bottom-0 inset-x-0 p-6 bg-gradient-to-t from-navy to-transparent">
+            <div class="label-tracked text-gold mb-1">Massif de l'Estérel</div>
+            <div class="font-display text-xl">Précision · Lumière · Confiance</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PAIN POINTS -->
+<section id="problemes" class="bg-navy text-white py-24 lg:py-32 relative overflow-hidden">
+  <div class="absolute inset-0 dot-grid opacity-40"></div>
+  <div class="relative max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="reveal max-w-3xl">
+      <div class="label-tracked text-gold mb-4">Vos défis, nos solutions</div>
+      <h2 class="font-display text-4xl lg:text-5xl text-white leading-tight">La comptabilité vous prend trop de temps&nbsp;?</h2>
+    </div>
+    <div class="mt-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- 4 cards -->
+      <div class="reveal card-hover bg-white/[0.04] border border-white/10 rounded-2xl p-8">
+        <div class="text-gold text-3xl mb-5">🕐</div>
+        <p class="text-cream/85 leading-relaxed">Perdre des heures sur vos déclarations TVA chaque mois.</p>
+      </div>
+      <div class="reveal card-hover bg-white/[0.04] border border-white/10 rounded-2xl p-8">
+        <div class="text-gold text-3xl mb-5">📉</div>
+        <p class="text-cream/85 leading-relaxed">Ne pas savoir si votre entreprise est vraiment rentable.</p>
+      </div>
+      <div class="reveal card-hover bg-white/[0.04] border border-white/10 rounded-2xl p-8">
+        <div class="text-gold text-3xl mb-5">📋</div>
+        <p class="text-cream/85 leading-relaxed">Les obligations fiscales qui changent sans arrêt.</p>
+      </div>
+      <div class="reveal card-hover bg-white/[0.04] border border-white/10 rounded-2xl p-8">
+        <div class="text-gold text-3xl mb-5">💸</div>
+        <p class="text-cream/85 leading-relaxed">Payer trop d'impôts faute de conseil adapté.</p>
+      </div>
+    </div>
+    <p class="reveal mt-14 text-center font-display text-2xl lg:text-3xl text-white/90 max-w-3xl mx-auto leading-snug">
+      Chez <span class="text-gold">FINANCEA ESTÉREL</span>, nous transformons ces contraintes en leviers de croissance.
+    </p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="bg-cream py-24 lg:py-32">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="reveal text-center max-w-3xl mx-auto">
+      <div class="label-tracked text-gold mb-4">Nos expertises</div>
+      <h2 class="font-display text-4xl lg:text-5xl text-navy leading-tight">Des services comptables pensés pour les PME</h2>
+      <div class="gold-rule mx-auto mt-6"></div>
+    </div>
+    <div class="mt-16 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- 6 services -->
+      <div class="reveal card-hover bg-white rounded-2xl p-8 border border-black/5">
+        <div class="text-3xl mb-5">📊</div>
+        <h3 class="font-display text-xl text-navy mb-3">Tenue de comptabilité</h3>
+        <p class="text-muted leading-relaxed">Saisie, révision, bilan annuel. On s'occupe de tout, vous pilotez votre activité.</p>
+      </div>
+      <div class="reveal card-hover bg-white rounded-2xl p-8 border border-black/5">
+        <div class="text-3xl mb-5">💼</div>
+        <h3 class="font-display text-xl text-navy mb-3">Conseil fiscal</h3>
+        <p class="text-muted leading-relaxed">Optimisation IS, TVA, plus-values : des stratégies fiscales adaptées à votre situation.</p>
+      </div>
+      <div class="reveal card-hover bg-white rounded-2xl p-8 border border-black/5">
+        <div class="text-3xl mb-5">📝</div>
+        <h3 class="font-display text-xl text-navy mb-3">Création d'entreprise</h3>
+        <p class="text-muted leading-relaxed">Choix du statut juridique, immatriculation, prévisionnel : on vous accompagne dès le début.</p>
+      </div>
+      <div class="reveal card-hover bg-white rounded-2xl p-8 border border-black/5">
+        <div class="text-3xl mb-5">📈</div>
+        <h3 class="font-display text-xl text-navy mb-3">Tableaux de bord & pilotage</h3>
+        <p class="text-muted leading-relaxed">Suivez votre rentabilité en temps réel avec des indicateurs clairs et actionnables.</p>
+      </div>
+      <div class="reveal card-hover bg-white rounded-2xl p-8 border border-black/5">
+        <div class="text-3xl mb-5">👥</div>
+        <h3 class="font-display text-xl text-navy mb-3">Social & Paie</h3>
+        <p class="text-muted leading-relaxed">Gestion des bulletins de paie, déclarations sociales, entrées et sorties de salariés.</p>
+      </div>
+      <div class="reveal card-hover bg-white rounded-2xl p-8 border border-black/5">
+        <div class="text-3xl mb-5">🔍</div>
+        <h3 class="font-display text-xl text-navy mb-3">Audit & Commissariat aux comptes</h3>
+        <p class="text-muted leading-relaxed">Certification des comptes, due diligence, rapports réglementaires.</p>
+      </div>
+    </div>
+    <div class="text-center mt-14">
+      <a href="#contact" class="text-gold font-semibold tracking-wide hover:underline">Voir tous nos services →</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="pourquoi-nous" class="bg-navy text-white py-24 lg:py-32 relative overflow-hidden">
+  <div class="absolute inset-0 geo-bg opacity-40"></div>
+  <div class="relative max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="reveal text-center max-w-3xl mx-auto">
+      <div class="label-tracked text-gold mb-4">Pourquoi nous</div>
+      <h2 class="font-display text-4xl lg:text-5xl text-white">Pourquoi choisir FINANCEA ESTÉREL ?</h2>
+      <div class="gold-rule mx-auto mt-6"></div>
+    </div>
+    <div class="mt-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div class="reveal text-center lg:text-left">
+        <div class="text-gold text-4xl mb-5">🌊</div>
+        <h3 class="font-display text-xl mb-3">Ancrage local</h3>
+        <p class="text-cream/75 text-sm leading-relaxed">Nous connaissons le tissu économique du Var et des Alpes-Maritimes. Nos conseils sont contextualisés à votre réalité.</p>
+      </div>
+      <div class="reveal text-center lg:text-left">
+        <div class="text-gold text-4xl mb-5">⚡</div>
+        <h3 class="font-display text-xl mb-3">Réactivité garantie</h3>
+        <p class="text-cream/75 text-sm leading-relaxed">Votre expert-comptable vous répond sous 24h ouvrées. Pas de secrétariat, une relation directe.</p>
+      </div>
+      <div class="reveal text-center lg:text-left">
+        <div class="text-gold text-4xl mb-5">🔒</div>
+        <h3 class="font-display text-xl mb-3">Transparence tarifaire</h3>
+        <p class="text-cream/75 text-sm leading-relaxed">Des forfaits clairs, sans surprise. Vous savez exactement ce que vous payez et pourquoi.</p>
+      </div>
+      <div class="reveal text-center lg:text-left">
+        <div class="text-gold text-4xl mb-5">📱</div>
+        <h3 class="font-display text-xl mb-3">Tout en ligne</h3>
+        <p class="text-cream/75 text-sm leading-relaxed">Dépôt de documents, échange sécurisé, signature électronique. Gérez votre comptabilité depuis votre téléphone.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="bg-navy-deep text-white py-16 border-y border-white/5">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid grid-cols-2 lg:grid-cols-4 gap-10 text-center">
+    <div class="reveal">
+      <div class="font-display text-5xl text-gold"><span class="counter" data-target="200">0</span>+</div>
+      <div class="mt-2 text-sm text-cream/70 label-tracked">clients accompagnés</div>
+    </div>
+    <div class="reveal">
+      <div class="font-display text-5xl text-gold"><span class="counter" data-target="15">0</span> ans</div>
+      <div class="mt-2 text-sm text-cream/70 label-tracked">d'expérience</div>
+    </div>
+    <div class="reveal">
+      <div class="font-display text-5xl text-gold"><span class="counter" data-target="98">0</span>%</div>
+      <div class="mt-2 text-sm text-cream/70 label-tracked">taux de satisfaction</div>
+    </div>
+    <div class="reveal">
+      <div class="font-display text-5xl text-gold"><span class="counter" data-target="24">0</span>h</div>
+      <div class="mt-2 text-sm text-cream/70 label-tracked">délai de réponse moyen</div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="temoignages" class="bg-cream py-24 lg:py-32">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="reveal text-center max-w-3xl mx-auto">
+      <div class="label-tracked text-gold mb-4">Témoignages</div>
+      <h2 class="font-display text-4xl lg:text-5xl text-navy">Ce que disent nos clients</h2>
+      <div class="gold-rule mx-auto mt-6"></div>
+    </div>
+    <div class="mt-16 grid lg:grid-cols-3 gap-8">
+      <div class="reveal card-hover bg-white rounded-2xl p-8 shadow-soft relative">
+        <div class="quote-mark absolute top-4 right-6">"</div>
+        <p class="text-navy/85 leading-relaxed">Depuis que j'ai confié ma comptabilité à FINANCEA ESTÉREL, je dors mieux. Réactifs, pédagogues, et vraiment à l'écoute de nos besoins.</p>
+        <div class="mt-6 pt-6 border-t border-black/5">
+          <div class="font-semibold text-navy">Sophie M.</div>
+          <div class="text-sm text-muted">Gérante d'un restaurant — Fréjus</div>
+          <div class="text-gold mt-1">★★★★★</div>
+        </div>
+      </div>
+      <div class="reveal card-hover bg-white rounded-2xl p-8 shadow-soft relative">
+        <div class="quote-mark absolute top-4 right-6">"</div>
+        <p class="text-navy/85 leading-relaxed">Ils ont restructuré toute notre fiscalité lors d'une acquisition. Résultat : des économies substantielles et une vision claire pour l'avenir.</p>
+        <div class="mt-6 pt-6 border-t border-black/5">
+          <div class="font-semibold text-navy">Marc T.</div>
+          <div class="text-sm text-muted">Dirigeant PME BTP — Cannes</div>
+          <div class="text-gold mt-1">★★★★★</div>
+        </div>
+      </div>
+      <div class="reveal card-hover bg-white rounded-2xl p-8 shadow-soft relative">
+        <div class="quote-mark absolute top-4 right-6">"</div>
+        <p class="text-navy/85 leading-relaxed">Enfin un cabinet qui parle notre langue. Pas de jargon, des conseils concrets et un vrai suivi mensuel.</p>
+        <div class="mt-6 pt-6 border-t border-black/5">
+          <div class="font-semibold text-navy">Aurélie D.</div>
+          <div class="text-sm text-muted">Auto-entrepreneuse — Saint-Raphaël</div>
+          <div class="text-gold mt-1">★★★★★</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="tarifs" class="bg-white py-24 lg:py-32">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="reveal text-center max-w-3xl mx-auto">
+      <div class="label-tracked text-gold mb-4">Tarifs</div>
+      <h2 class="font-display text-4xl lg:text-5xl text-navy">Des forfaits adaptés à chaque étape</h2>
+      <p class="mt-4 text-muted text-lg">Transparence totale, sans engagement.</p>
+      <div class="gold-rule mx-auto mt-6"></div>
+    </div>
+
+    <div class="mt-16 grid lg:grid-cols-3 gap-8 items-stretch">
+      <!-- Essentiel -->
+      <div class="reveal card-hover rounded-2xl border-2 border-navy/10 bg-white p-8 flex flex-col">
+        <div class="label-tracked text-muted mb-3">Essentiel</div>
+        <div class="font-display text-4xl text-navy">89€<span class="text-base font-sans text-muted">/mois HT</span></div>
+        <p class="mt-2 text-sm text-muted">Auto-entrepreneurs, micro-entreprises</p>
+        <ul class="mt-8 space-y-3 text-sm flex-1">
+          <li class="flex gap-3"><span class="text-success">✓</span><span>Tenue comptable mensuelle</span></li>
+          <li class="flex gap-3"><span class="text-success">✓</span><span>Déclarations TVA</span></li>
+          <li class="flex gap-3"><span class="text-success">✓</span><span>Bilan annuel</span></li>
+          <li class="flex gap-3"><span class="text-success">✓</span><span>Accès espace client en ligne</span></li>
+          <li class="flex gap-3 text-muted/70"><span>✗</span><span>Conseil fiscal avancé</span></li>
+          <li class="flex gap-3 text-muted/70"><span>✗</span><span>Tableaux de bord</span></li>
+        </ul>
+        <a href="#contact" class="mt-8 block text-center rounded-full border-2 border-navy text-navy font-semibold py-3 hover:bg-navy hover:text-white transition">Commencer</a>
+      </div>
+
+      <!-- Croissance (highlighted) -->
+      <div class="reveal card-hover rounded-2xl bg-navy text-white p-8 flex flex-col relative shadow-2xl lg:-mt-6 lg:scale-[1.03]">
+        <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-gold text-navy text-xs font-bold tracking-wider uppercase px-4 py-1.5 rounded-full">Le plus populaire</span>
+        <div class="label-tracked text-gold mb-3">Croissance</div>
+        <div class="font-display text-4xl text-white">249€<span class="text-base font-sans text-cream/70">/mois HT</span></div>
+        <p class="mt-2 text-sm text-cream/70">PME jusqu'à 10 salariés</p>
+        <ul class="mt-8 space-y-3 text-sm flex-1 text-cream/90">
+          <li class="flex gap-3"><span class="text-gold">✓</span><span>Tout Essentiel inclus</span></li>
+          <li class="flex gap-3"><span class="text-gold">✓</span><span>Conseil fiscal personnalisé</span></li>
+          <li class="flex gap-3"><span class="text-gold">✓</span><span>Tableaux de bord mensuels</span></li>
+          <li class="flex gap-3"><span class="text-gold">✓</span><span>Gestion de la paie (jusqu'à 5 salariés)</span></li>
+          <li class="flex gap-3"><span class="text-gold">✓</span><span>Réunion trimestrielle de pilotage</span></li>
+          <li class="flex gap-3"><span class="text-gold">✓</span><span>Réponse prioritaire 24h</span></li>
+        </ul>
+        <a href="#contact" class="mt-8 btn-gold rounded-full text-center py-3">Demander un devis</a>
+      </div>
+
+      <!-- Expertise -->
+      <div class="reveal card-hover rounded-2xl border-2 border-navy/10 bg-white p-8 flex flex-col">
+        <div class="label-tracked text-muted mb-3">Expertise</div>
+        <div class="font-display text-4xl text-navy">Sur devis</div>
+        <p class="mt-2 text-sm text-muted">PME et groupes, besoins spécifiques</p>
+        <ul class="mt-8 space-y-3 text-sm flex-1">
+          <li class="flex gap-3"><span class="text-success">✓</span><span>Tout Croissance inclus</span></li>
+          <li class="flex gap-3"><span class="text-success">✓</span><span>Audit et commissariat aux comptes</span></li>
+          <li class="flex gap-3"><span class="text-success">✓</span><span>Accompagnement levée de fonds / cession</span></li>
+          <li class="flex gap-3"><span class="text-success">✓</span><span>Interlocuteur dédié senior</span></li>
+          <li class="flex gap-3"><span class="text-success">✓</span><span>Conseil juridique et social</span></li>
+        </ul>
+        <a href="#contact" class="mt-8 block text-center rounded-full border-2 border-navy text-navy font-semibold py-3 hover:bg-navy hover:text-white transition">Nous contacter</a>
+      </div>
+    </div>
+
+    <p class="reveal text-center mt-12 text-navy/80 text-lg">
+      🎁 <strong>Premier rendez-vous de diagnostic offert</strong> et sans engagement — réservez le vôtre en 2 minutes.
+    </p>
+  </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section id="contact" class="bg-navy text-white py-24 lg:py-32 relative overflow-hidden">
+  <div class="absolute inset-0 dot-grid opacity-30"></div>
+  <div class="absolute -left-20 -bottom-20 w-[400px] h-[400px] rounded-full bg-gold/10 blur-3xl"></div>
+  <div class="relative max-w-3xl mx-auto px-6 lg:px-10">
+    <div class="reveal text-center">
+      <div class="label-tracked text-gold mb-4">Contact</div>
+      <h2 class="font-display text-4xl lg:text-5xl text-white">Obtenez votre devis gratuit en 2 minutes</h2>
+      <p class="mt-4 text-cream/80 text-lg">Un expert vous recontacte sous 24h ouvrées.</p>
+      <div class="gold-rule mx-auto mt-6"></div>
+    </div>
+
+    <div id="formWrap" class="reveal mt-12">
+      <form id="leadForm" novalidate class="grid sm:grid-cols-2 gap-4">
+        <div class="sm:col-span-2 grid sm:grid-cols-2 gap-4">
+          <input class="input" type="text" name="name" placeholder="Prénom & Nom *" required aria-label="Prénom et nom" />
+          <input class="input" type="email" name="email" placeholder="Email professionnel *" required aria-label="Email" />
+        </div>
+        <input class="input" type="tel" name="phone" placeholder="Téléphone" aria-label="Téléphone" />
+        <input class="input" type="text" name="company" placeholder="Nom de l'entreprise" aria-label="Entreprise" />
+        <select class="input" name="sector" aria-label="Secteur d'activité">
+          <option value="">Secteur d'activité</option>
+          <option>Commerce</option><option>BTP</option><option>Restauration</option>
+          <option>Santé</option><option>Services</option><option>Immobilier</option><option>Autre</option>
+        </select>
+        <select class="input" name="ca" aria-label="Chiffre d'affaires annuel">
+          <option value="">Chiffre d'affaires annuel</option>
+          <option>&lt; 50k€</option><option>50k–200k€</option><option>200k–500k€</option><option>&gt; 500k€</option>
+        </select>
+        <textarea class="input sm:col-span-2" rows="4" name="message" placeholder="Ex : Je cherche un expert-comptable pour ma SARL dans le secteur BTP..." aria-label="Votre besoin"></textarea>
+        <label class="sm:col-span-2 flex items-start gap-3 text-sm text-cream/80">
+          <input type="checkbox" name="rgpd" required class="mt-1 accent-gold" />
+          <span>J'accepte que mes données soient utilisées pour être recontacté(e) par FINANCEA ESTÉREL.</span>
+        </label>
+        <button type="submit" class="sm:col-span-2 btn-gold rounded-full py-4 font-semibold text-base">Envoyer ma demande →</button>
+      </form>
+      <div class="mt-8 grid sm:grid-cols-3 gap-4 text-center text-sm text-cream/75">
+        <div>🔒 Données sécurisées</div>
+        <div>⚡ Réponse sous 24h</div>
+        <div>🤝 Sans engagement</div>
+      </div>
+    </div>
+
+    <div id="formSuccess" class="hidden reveal mt-12 text-center bg-white/[0.06] border border-gold/40 rounded-2xl p-12">
+      <div class="text-5xl mb-4">✅</div>
+      <h3 class="font-display text-3xl text-white mb-3">Merci !</h3>
+      <p class="text-cream/85 text-lg">Un expert FINANCEA ESTÉREL vous contacte sous 24h ouvrées.</p>
+    </div>
+  </div>
+</section>
+
+<!-- LOCAL SEO -->
+<section class="bg-cream py-24 lg:py-32">
+  <div class="max-w-5xl mx-auto px-6 lg:px-10">
+    <div class="reveal">
+      <div class="label-tracked text-gold mb-4">Zone d'intervention</div>
+      <h2 class="font-display text-3xl lg:text-4xl text-navy leading-tight">Votre expert-comptable dans le Var et sur la Côte d'Azur</h2>
+      <div class="gold-rule mt-6"></div>
+      <div class="mt-8 space-y-5 text-navy/85 leading-relaxed text-lg">
+        <p>FINANCEA ESTÉREL est un cabinet d'expertise-comptable présent à Fréjus et rayonnant sur l'ensemble du Var et des Alpes-Maritimes : Saint-Raphaël, Cannes, Antibes, Draguignan, Toulon. Nous accompagnons les TPE, PME, artisans, commerçants et professions libérales dans leur gestion comptable, fiscale et sociale.</p>
+        <p>Que vous soyez en phase de création d'entreprise, en croissance ou en transmission, notre équipe d'experts-comptables inscrits à l'Ordre est à vos côtés pour sécuriser votre activité et optimiser votre situation fiscale.</p>
+      </div>
+      <div class="mt-10 flex flex-wrap">
+        <span class="pill">Fréjus</span><span class="pill">Saint-Raphaël</span><span class="pill">Cannes</span>
+        <span class="pill">Antibes</span><span class="pill">Nice</span><span class="pill">Draguignan</span>
+        <span class="pill">Toulon</span><span class="pill">Hyères</span><span class="pill">Brignoles</span><span class="pill">Grasse</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="bg-white py-24 lg:py-32">
+  <div class="max-w-3xl mx-auto px-6 lg:px-10">
+    <div class="reveal text-center">
+      <div class="label-tracked text-gold mb-4">FAQ</div>
+      <h2 class="font-display text-4xl lg:text-5xl text-navy">Questions fréquentes</h2>
+      <div class="gold-rule mx-auto mt-6"></div>
+    </div>
+    <div class="mt-12 space-y-4">
+      <details class="reveal group bg-cream/60 rounded-xl border border-black/5 p-6">
+        <summary class="flex justify-between items-center cursor-pointer font-display text-lg text-navy">Combien coûte un expert-comptable pour une PME ?<span class="faq-icon text-gold text-2xl">＋</span></summary>
+        <p class="mt-4 text-muted leading-relaxed">Le coût dépend du volume de votre activité et des services dont vous avez besoin. Nos forfaits démarrent à 89€/mois HT. Nous vous proposons un devis personnalisé gratuit après un premier échange de 30 minutes.</p>
+      </details>
+      <details class="reveal group bg-cream/60 rounded-xl border border-black/5 p-6">
+        <summary class="flex justify-between items-center cursor-pointer font-display text-lg text-navy">Puis-je changer d'expert-comptable en cours d'année ?<span class="faq-icon text-gold text-2xl">＋</span></summary>
+        <p class="mt-4 text-muted leading-relaxed">Oui, tout à fait. La transition est possible à tout moment. Nous gérons la reprise de dossier avec votre ancien cabinet pour que vous n'ayez aucune démarche à faire.</p>
+      </details>
+      <details class="reveal group bg-cream/60 rounded-xl border border-black/5 p-6">
+        <summary class="flex justify-between items-center cursor-pointer font-display text-lg text-navy">Travaillez-vous avec des outils en ligne ?<span class="faq-icon text-gold text-2xl">＋</span></summary>
+        <p class="mt-4 text-muted leading-relaxed">Oui. Nous utilisons des plateformes sécurisées (compatible MyUnisoft, Pennylane, Dext) pour le dépôt de documents et le suivi en temps réel.</p>
+      </details>
+      <details class="reveal group bg-cream/60 rounded-xl border border-black/5 p-6">
+        <summary class="flex justify-between items-center cursor-pointer font-display text-lg text-navy">Êtes-vous inscrit à l'Ordre des Experts-Comptables ?<span class="faq-icon text-gold text-2xl">＋</span></summary>
+        <p class="mt-4 text-muted leading-relaxed">Oui. FINANCEA ESTÉREL est inscrit auprès de l'Ordre des Experts-Comptables de la région PACA. Votre dossier est entre des mains réglementées.</p>
+      </details>
+      <details class="reveal group bg-cream/60 rounded-xl border border-black/5 p-6">
+        <summary class="flex justify-between items-center cursor-pointer font-display text-lg text-navy">Combien de temps pour établir un bilan annuel ?<span class="faq-icon text-gold text-2xl">＋</span></summary>
+        <p class="mt-4 text-muted leading-relaxed">En moyenne 4 à 6 semaines après réception de tous les documents. Nous vous accompagnons dans la collecte pour respecter les délais légaux.</p>
+      </details>
+      <details class="reveal group bg-cream/60 rounded-xl border border-black/5 p-6">
+        <summary class="flex justify-between items-center cursor-pointer font-display text-lg text-navy">Gérez-vous aussi les associations et professions libérales ?<span class="faq-icon text-gold text-2xl">＋</span></summary>
+        <p class="mt-4 text-muted leading-relaxed">Oui. Notre cabinet accompagne également les associations loi 1901, les SCI, et toutes les professions libérales (médecins, avocats, architectes, etc.).</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-navy-deep text-cream/80 pt-20 pb-8">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid md:grid-cols-3 gap-12">
+    <div>
+      <div class="flex items-baseline gap-2">
+        <span class="font-display font-bold text-2xl text-white">FINANCEA</span>
+        <span class="label-tracked text-gold">Estérel</span>
+      </div>
+      <p class="mt-4 text-sm leading-relaxed max-w-xs">Votre expert-comptable sur la Côte d'Azur — simple, réactif, humain.</p>
+      <div class="mt-6 flex gap-3">
+        <a aria-label="LinkedIn" href="#" class="w-10 h-10 rounded-full border border-white/15 flex items-center justify-center hover:bg-gold hover:text-navy hover:border-gold transition">in</a>
+        <a aria-label="Google Business" href="#" class="w-10 h-10 rounded-full border border-white/15 flex items-center justify-center hover:bg-gold hover:text-navy hover:border-gold transition">G</a>
+      </div>
+    </div>
+    <div>
+      <div class="label-tracked text-gold mb-5">Navigation</div>
+      <ul class="space-y-3 text-sm">
+        <li><a class="hover:text-gold" href="#services">Nos services</a></li>
+        <li><a class="hover:text-gold" href="#pourquoi-nous">Pourquoi nous</a></li>
+        <li><a class="hover:text-gold" href="#tarifs">Tarifs</a></li>
+        <li><a class="hover:text-gold" href="#contact">Contact</a></li>
+      </ul>
+      <div class="label-tracked text-gold mb-3 mt-8">Légal</div>
+      <ul class="space-y-2 text-sm">
+        <li><a class="hover:text-gold" href="#">Mentions légales</a></li>
+        <li><a class="hover:text-gold" href="#">RGPD</a></li>
+        <li><a class="hover:text-gold" href="#">CGU</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="label-tracked text-gold mb-5">Contact</div>
+      <ul class="space-y-3 text-sm">
+        <li>📍 Fréjus, Var (83) — Déplacements sur la Côte d'Azur</li>
+        <li>📞 +33 (0)4 XX XX XX XX</li>
+        <li>✉️ contact@financea-esterel.fr</li>
+        <li>🕐 Lun–Ven : 9h–18h</li>
+      </ul>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 mt-16 pt-6 border-t border-white/10 text-xs text-cream/60 text-center">
+    © 2025 FINANCEA ESTÉREL — Cabinet d'Expertise-Comptable — Tous droits réservés
+  </div>
+</footer>
+
+<script>
+  // Mobile menu
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+  // Scroll reveal
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Counter animation
+  const counterIO = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      const el = e.target;
+      const target = +el.dataset.target;
+      const dur = 1600; const start = performance.now();
+      const tick = (now) => {
+        const p = Math.min(1, (now - start) / dur);
+        const eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(target * eased);
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+      counterIO.unobserve(el);
+    });
+  }, { threshold: 0.5 });
+  document.querySelectorAll('.counter').forEach(el => counterIO.observe(el));
+
+  // Form
+  const form = document.getElementById('leadForm');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    document.getElementById('formWrap').classList.add('hidden');
+    const s = document.getElementById('formSuccess');
+    s.classList.remove('hidden');
+    setTimeout(() => s.classList.add('in'), 30);
+    s.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+</script>
+</body>
+</html>
